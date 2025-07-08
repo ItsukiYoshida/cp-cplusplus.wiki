@@ -1,11 +1,11 @@
 - **Home**
-- **[[Getting Started | 開発を始める]]**
-  - [[Development Environment | 開発環境の構築]]
-  - [[Build & Test | ビルドとテスト]]
-- **[[Contribution Guide | 貢献ガイドライン]]**
-  - [[Coding Style | コーディングスタイル]]
-  - [[Pull Request Workflow | プルリクエストのワークフロー]]
-  - [[Issue Management | Issueの運用方針]]
-- **[[Internal Tools | 内部ツール]]**
-  - [[Expander | expander.py の使い方]]
+- **[[Getting Started]]**
+  - [[Development Environment]]
+  - [[Build & Test]]
+- **[[Contribution Guide]]**
+  - [[Coding Style]]
+  - [[Pull Request Workflow]]
+  - [[Issue Management]]
+- **[[Internal Tools]]**
+  - [[Expander]]
   - [[CI/CD]]
